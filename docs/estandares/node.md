@@ -34,9 +34,9 @@ e2e/            servidor levantado de verdad
 ## API
 
 - JSON siempre. Status correctos: 200, 201, 400 (entrada inválida), 404 (no existe).
-- Error: `{ "error": "mensaje en español" }`.
+- Error: `{ "error": "mensaje en español", "campo": "nombre del campo inválido" }` cuando aplique.
 - Se valida el body y los parámetros antes de usarlos.
-- Handler: máximo 15 líneas.
+- Handler: máximo 12 líneas.
 
 ## TypeScript
 
