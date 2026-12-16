@@ -1,7 +1,7 @@
 # Resultados y consulta de partidos
 
 **Módulo:** node
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 La API permite consultar equipos, pero no cargar resultados ni consultar los partidos de un equipo.

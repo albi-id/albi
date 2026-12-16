@@ -1,26 +1,13 @@
 # Node: resultados y partidos
 
-**Pedido:** "Quiero cargar resultados y consultar los partidos de un equipo."
+La API permite cargar resultados con `POST /partidos` y consultar los partidos de un equipo con `GET /equipos/{id}/partidos`. Los datos se guardan en memoria.
 
-## Los 2 endpoints
+El POST requiere fecha entera, equipos existentes y distintos, y goles enteros no negativos. El servidor asigna el ID; los envíos repetidos crean partidos independientes. Devuelve `400` ante datos inválidos.
 
-| Endpoint | Para qué |
-|---|---|
-| `POST /partidos` | Cargar el resultado de un partido |
-| `GET /equipos/{id}/partidos` | Ver los partidos de un equipo |
+La consulta incluye al equipo como local o visitante, conserva partidos preexistentes sin goles y ordena por fecha e ID ascendente. Devuelve `200 []` si el equipo existe pero no tiene partidos, y `404` si no existe.
 
-Forma de un partido:
+## Probar
 
-```json
-{ "id": 1, "fecha": 1, "local": "camba-cua", "visitante": "river", "golesLocal": 2, "golesVisitante": 1 }
-```
-
-Los datos se guardan en memoria.
-
-- Dónde: los dos endpoints en `src/app.ts`.
-- Ejemplo a seguir: `GET /equipos` y `tests/equipos.test.ts`.
-- E2E: en `e2e/`. Una sola prueba: cargar un resultado y verlo al consultar el equipo.
-
-El pedido está incompleto a propósito: descubrí qué falta decidir.
-
-Probar a mano: `npm run dev` (puerto 3000)
+- Unitarios: `npm test`
+- E2E: `npm run e2e`
+- Manual: `npm run dev` (puerto 3000), enviar un POST con fecha, local, visitante y goles; luego consultar `/equipos/camba-cua/partidos`.
