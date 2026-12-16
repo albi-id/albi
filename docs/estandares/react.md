@@ -35,7 +35,7 @@ src/
 ## Límites propios
 
 - Componente: máximo 60 líneas de JSX + lógica.
-- Props: máximo 5. Más → agrupar en un objeto tipado.
+- Props: máximo 5. Más → agrupar en un objeto tipado!
 
 ## TypeScript
 
