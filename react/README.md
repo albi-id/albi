@@ -10,3 +10,9 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjetas de resultado
+
+Cada partido muestra fecha, equipos y resultado; destaca al ganador con la etiqueta “Ganador” y marca los encuentros sin goles como “Pendiente”.
+Probar a mano: ejecutar `npm run dev` y abrir la portada; verificar partidos ganados, empatados y pendientes.
+Pruebas: `npm test` y `npm run e2e`.

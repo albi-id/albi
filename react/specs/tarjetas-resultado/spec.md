@@ -1,7 +1,7 @@
 # Tarjetas de resultado
 
 **Módulo:** react
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 La pantalla no muestra los partidos ni permite distinguir resultados ganados, empatados o pendientes.
@@ -9,7 +9,7 @@ La pantalla no muestra los partidos ni permite distinguir resultados ganados, em
 ## Decisiones
 - Mostrar fecha, nombres y marcador; buscar nombres por ID y respetar el orden de `partidos.json`.
 - Mostrar “Ganador” y resaltar al vencedor; empate sin etiqueta ni resaltado. Sin goles: “Pendiente”, sin marcador.
-- Supuesto por el límite de un archivo de código: declarar `TarjetaPartido` en `App.tsx`, sin crear el archivo indicado en el README.
+- `TarjetaPartido` se implementa en `src/components/TarjetaPartido.tsx` y se muestra desde `App.tsx`.
 
 ## Historias de usuario
 | ID | Como | Quiero | Para |
